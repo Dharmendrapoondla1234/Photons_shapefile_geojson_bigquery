@@ -1,0 +1,5 @@
+geopandas
+fiona
+shapely
+pyproj
+google-cloud-storage
