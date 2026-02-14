@@ -3,4 +3,7 @@ fiona
 shapely
 pyproj
 google-cloud-storage
+<<<<<<< HEAD
 google-cloud-bigquery
+=======
+>>>>>>> 554d64f39386bc99b3957d2726fef3bae7843442
