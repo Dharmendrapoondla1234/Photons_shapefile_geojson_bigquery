@@ -1,0 +1,6 @@
+geopandas
+fiona
+shapely
+pyproj
+google-cloud-storage
+google-cloud-bigquery
